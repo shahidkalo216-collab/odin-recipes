@@ -1,0 +1,16 @@
+* {
+  background-color: aqua
+}
+h1 {
+  text-align: center;
+  background-color: brown;
+}
+ul {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+}
+li a {
+  text-align: center;
+  background-color: brown;
+}
