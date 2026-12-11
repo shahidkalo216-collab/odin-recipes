@@ -9,8 +9,14 @@ ul {
   display: flex;
   list-style: none;
   gap: 15px;
+  height: 300px;
+  width: 300px; 
+  border: 2px;
+  border-color: black;
+  border-radius: 3px 4px 3px 4px;
 }
 li a {
   text-align: center;
   background-color: brown;
+
 }
