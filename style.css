@@ -5,6 +5,14 @@ h1 {
   text-align: center;
   background-color: brown;
 }
+nav{
+  display: flex;
+  box-shadow: black;
+  background-color: black;
+  border: 3px;
+  border-radius: 3px;
+
+}
 ul {
   display: flex;
   list-style: none;
