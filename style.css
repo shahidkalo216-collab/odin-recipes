@@ -11,7 +11,13 @@ nav{
   background-color: black;
   border: 3px;
   border-radius: 3px;
-
+  align-content: center;
+  text-align: center;
+}
+#navbar{
+  text-align: center;
+  display: flex;
+  align-items: center;
 }
 ul {
   display: flex;
