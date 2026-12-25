@@ -14,12 +14,15 @@ nav{
   align-content: center;
   text-align: center;
 }
-#navbar{
+.navbar{
   text-align: center;
   display: flex;
   align-items: center;
+  border:1px;
+  border-radius:2px 4px;
+  padding: 3px;
 }
-ul {
+ul li a{
   display: flex;
   list-style: none;
   gap: 15px;
@@ -28,9 +31,4 @@ ul {
   border: 2px;
   border-color: black;
   border-radius: 3px 4px 3px 4px;
-}
-li a {
-  text-align: center;
-  background-color: brown;
-
 }

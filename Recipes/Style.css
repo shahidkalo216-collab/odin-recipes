@@ -1,0 +1,12 @@
+*{
+background-color: pink;
+}
+h1{
+border: 3px;
+  padding: 4px;
+  background-color:aqua;
+}
+img {
+  height: 120px;
+  width: 200px;
+}
