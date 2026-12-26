@@ -1,34 +1,28 @@
-* {
-  background-color: aqua
-}
-h1 {
-  text-align: center;
-  background-color: brown;
+body{
+  display:flex;
+  align-items: center;
 }
 nav{
-  display: flex;
-  box-shadow: black;
-  background-color: black;
-  border: 3px;
-  border-radius: 3px;
-  align-content: center;
-  text-align: center;
+  display: inline-flex;
+ align-items: center;
+ background-color: black;
+ color: white;
+ cursor: pointer;
 }
-.navbar{
+ul{
+  display: flex;
   text-align: center;
+  gap: 45px;
+  border-radius: 30%;
+  box-shadow: 3px;
+}
+li{
   display: flex;
   align-items: center;
-  border:1px;
-  border-radius:2px 4px;
-  padding: 3px;
+  text-align: center;
 }
-ul li a{
+li a {
   display: flex;
-  list-style: none;
-  gap: 15px;
-  height: 300px;
-  width: 300px; 
-  border: 2px;
-  border-color: black;
-  border-radius: 3px 4px 3px 4px;
+  text-align: center;
+  align-items: center;
 }
